@@ -1,0 +1,17 @@
+:root{--green:#245b35;--leaf:#5c9b42;--orange:#e98b27;--cream:#fffdf5;--pale:#eef5e9;--ink:#243329}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:var(--cream)}
+.hero{min-height:82vh;color:white;background:linear-gradient(120deg,rgba(24,75,42,.94),rgba(72,133,57,.83)),radial-gradient(circle at 80% 20%,#f2a33a,transparent 28%);padding:22px 7% 70px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.brand{font-size:1.6rem;font-weight:900;color:white;text-decoration:none;letter-spacing:2px}.brand span{margin-left:8px}
+.links{display:flex;gap:17px;flex-wrap:wrap}.links a{color:white;text-decoration:none;font-size:.9rem}.links a:hover{text-decoration:underline}
+.hero-content{max-width:720px;margin:100px auto 20px;text-align:center}.eyebrow{font-size:.78rem;letter-spacing:3px;font-weight:bold;color:var(--leaf)}.hero .eyebrow{color:#ffe0a5}
+h1{font-size:clamp(4rem,12vw,8rem);line-height:1;margin:10px 0;letter-spacing:8px}h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;color:var(--green);margin:8px 0 22px}.hero h2{color:#fff3d9;font-size:1.5rem}.hero-content>p:not(.eyebrow){font-size:1.1rem;max-width:620px;margin:20px auto 30px}
+.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;padding:12px 23px;border-radius:30px;font-weight:bold}
+.section{padding:76px 8%;max-width:1200px;margin:auto}.pale{max-width:none;background:var(--pale)}.pale>*{max-width:1000px;margin-left:auto;margin-right:auto}
+.section>p{max-width:900px}.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:28px}.team article,.steps article{background:white;padding:20px;border-radius:14px;box-shadow:0 5px 18px #214d2410}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps span{font-size:1.7rem;font-weight:900;color:var(--orange)}
+.note{background:#fff3d9;border-left:4px solid var(--orange);padding:12px 16px;border-radius:7px;margin-top:22px}
+.product{display:flex;align-items:center;gap:28px;background:white;padding:25px;border-radius:18px;max-width:850px}.product-icon{font-size:4rem}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:white;border-radius:12px;overflow:hidden}th,td{text-align:left;padding:15px;border-bottom:1px solid #e5ebdf}th{background:var(--green);color:white}
+.video-box{max-width:800px;background:white;padding:18px;border-radius:15px;text-align:center}.video-box video{width:100%;max-height:480px;border-radius:10px}.placeholder{font-size:4rem}.photo-placeholder{margin-top:18px;min-height:120px;border:2px dashed #9ab88b;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:12px;color:var(--green);padding:20px}
+footer{text-align:center;background:#1e482d;color:white;padding:35px 15px}footer strong{font-size:1.7rem;letter-spacing:3px}footer p{margin:4px}
+@media(max-width:700px){.hero-content{margin-top:65px}.links{gap:10px}.section{padding:55px 7%}.product{display:block}.product-icon{font-size:3rem}}
