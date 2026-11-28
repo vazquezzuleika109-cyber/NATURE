@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NATURE | Limpieza natural, conciencia ambiental</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+<header class="hero" id="inicio">
+  <nav>
+    <a class="brand" href="#inicio">NATURE<span>🌿</span></a>
+    <div class="links">
+      <a href="#nosotros">Quiénes somos</a><a href="#investigacion">Investigación</a>
+      <a href="#elaboracion">Elaboración</a><a href="#producto">Producto</a>
+      <a href="#comparativa">Comparativa</a><a href="#galeria">Galería</a>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <p class="eyebrow">LIMPIEZA ECOLÓGICA MULTIUSOS</p>
+    <h1>NATURE</h1>
+    <h2>Limpieza natural, conciencia ambiental.</h2>
+    <p>Una propuesta escolar que busca fomentar hábitos de limpieza más responsables y el aprovechamiento de residuos naturales.</p>
+    <a class="btn" href="#producto">Conoce nuestro producto</a>
+  </div>
+</header>
+
+<main>
+<section id="nosotros" class="section">
+  <p class="eyebrow">EL EQUIPO</p><h2>Quiénes somos</h2>
+  <p>Somos el Equipo 6 del Grupo 3 del CECyTEJ 24 Ixtapa, Puerto Vallarta, Jalisco. Desarrollamos NATURE como un proyecto escolar enfocado en una alternativa de limpieza multiusos y en el cuidado del medio ambiente.</p>
+  <div class="team">
+    <article><b>Zuleika Mayela Vazquez Camacho</b></article>
+    <article><b>Sofia Bautista Bautista</b></article>
+    <article><b>Nohemi Monserrath Ponce Gutierrez</b></article>
+  </div>
+</section>
+
+<section id="investigacion" class="section pale">
+  <p class="eyebrow">NUESTRO PROPÓSITO</p><h2>Investigación</h2>
+  <p>NATURE es un limpiador ecológico multiusos elaborado a base de cáscaras de naranja, vinagre blanco, agua, jabón Zote y bicarbonato de sodio. Su fórmula aprovecha ingredientes de uso cotidiano y residuos naturales, como las cáscaras de naranja, para crear una alternativa de limpieza para distintas superficies del hogar.</p>
+  <p>Su preparación permite reutilizar residuos orgánicos y aprovechar las propiedades limpiadoras de sus ingredientes. NATURE busca fomentar hábitos de limpieza más responsables y el cuidado del medio ambiente, ofreciendo una opción práctica para la limpieza cotidiana.</p>
+  <p class="note">La eficacia del producto se debe valorar mediante pruebas de uso. No se presenta como desinfectante.</p>
+</section>
+
+<section id="elaboracion" class="section">
+  <p class="eyebrow">CÓMO SE PREPARA</p><h2>Elaboración</h2>
+  <div class="steps">
+    <article><span>01</span><p>Colocar las cáscaras de cítricos en un frasco de vidrio de 1 litro y cubrirlas completamente con aproximadamente 500 ml de vinagre blanco. Dejar reposar 24 horas.</p></article>
+    <article><span>02</span><p>Dejar reposar la mezcla tapada en un lugar oscuro y fresco durante 2 semanas.</p></article>
+    <article><span>03</span><p>Colar las cáscaras y mezclar aproximadamente 500 ml del vinagre macerado con 500 ml de agua en una botella con atomizador.</p></article>
+    <article><span>04</span><p>Agregar 10–15 gotas de aceite esencial, 10 g de jabón rallado y 22 g de bicarbonato de sodio.</p></article>
+  </div>
+  <p class="note">Procedimiento transcrito según la receta compartida por el equipo.</p>
+</section>
+
+<section id="producto" class="section pale">
+  <p class="eyebrow">CONOCE NATURE</p><h2>Nuestro producto</h2>
+  <div class="product">
+    <div class="product-icon">🍊🌿</div>
+    <div><h3>Limpiador ecológico multiusos</h3>
+      <p>Presentación actual: botella de plástico de 500 ml con atomizador.</p>
+      <p>Ingredientes: cáscaras de naranja, vinagre blanco, agua, jabón Zote y bicarbonato de sodio.</p>
+    </div>
+  </div>
+</section>
+
+<section id="comparativa" class="section">
+  <p class="eyebrow">DOS OPCIONES</p><h2>Comparativa con PINOL</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Característica</th><th>NATURE</th><th>PINOL El Original</th></tr></thead>
+    <tbody>
+      <tr><td>Tipo</td><td>Proyecto de limpiador ecológico multiusos</td><td>Limpiador comercial</td></tr>
+      <tr><td>Ingredientes / base</td><td>Cáscaras de naranja, vinagre blanco, agua, jabón Zote y bicarbonato</td><td>Fórmula comercial a base de aceite de pino</td></tr>
+      <tr><td>Presentación del proyecto</td><td>Botella con atomizador de 500 ml</td><td>Presentaciones comerciales</td></tr>
+      <tr><td>Enfoque</td><td>Reutilización de cáscaras y hábitos responsables</td><td>Producto de limpieza de uso doméstico</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="galeria" class="section pale">
+  <p class="eyebrow">MATERIAL DEL PROYECTO</p><h2>Galería y videos</h2>
+  <p>Próximamente agregaremos fotografías de la botella y del producto terminado.</p>
+  <div class="video-box">
+    {% if video_exists %}
+      <video controls preload="metadata"><source src="{{ url_for('static', filename='videos/video_nature.mp4') }}" type="video/mp4">Tu navegador no puede reproducir este video.</video>
+      <p>Video de elaboración de NATURE.</p>
+    {% else %}
+      <div class="placeholder">🎬</div><p>Coloca tu video en <code>static/videos/video_nature.mp4</code> para mostrarlo aquí.</p>
+    {% endif %}
+  </div>
+  <div class="photo-placeholder">📷 <span>Espacio para fotografías del producto terminado</span></div>
+</section>
+</main>
+<footer><strong>NATURE</strong><p>Limpieza natural, conciencia ambiental.</p><small>Proyecto escolar · CECyTEJ 24 Ixtapa · Grupo 3 · Equipo 6</small></footer>
+</body></html>
